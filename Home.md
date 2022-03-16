@@ -2,7 +2,7 @@
 
 ## Get started
 
-- [Keycloak on Docker](https://www.keycloak.org/getting-started/getting-started-docker)
+- [Keycloak on Docker](https://www.keycloak.org/server/containers)
 - [Kubernetes Helm Chart](https://github.com/codecentric/helm-charts/tree/master/charts/keycloak) please use with high availability [Supported databases](https://www.keycloak.org/2022/02/dbs) or with [bitnami/postgresql-ha](https://github.com/bitnami/charts/tree/master/bitnami/postgresql-ha)
 
 ## Configuration
